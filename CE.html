@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="ce.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2 class="heading">Exchange Currency with Live Rates</h2>
+      <form>
+        <div class="input-section">
+          <label class="currency">Amount:</label>
+          <input type="text" id="amount" placeholder="Enter" />
+        </div>
+        <div class="dropdown">
+          <div class="from-section">
+            <label class="from">From:</label>
+            <div class="country-flag">
+              <img src="https://flagsapi.com/AU/flat/64.png" />
+              <select id="froms" name="from-country"></select>
+            </div>
+          </div>
+          <div class="to-section">
+            <label class="to">To:</label>
+            <div class="country-flag">
+              <img src="https://flagsapi.com/IN/flat/64.png" />
+              <select id="tos" name="to-country"></select>
+            </div>
+          </div>
+        </div>
+        <div class="live-rate">1 AUD = 58.11 INR</div>
+        <button class="convert-button">Convert</button>
+      </form>
+    </div>
+    <script src="country.js"></script>
+    <script src="ce.js"></script>
+  </body>
+</html>
